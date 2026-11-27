@@ -1,6 +1,6 @@
 # 🎬 world-execute-me-lyric-mv - Watch a Code-Drawn Chat Music Video
 
-[![Download the app](https://img.shields.io/badge/⬇%20Download-Latest%20Release-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/UnionSploit/world-execute-me-lyric-mv/releases)
+[![Download the app](https://img.shields.io/badge/⬇%20Download-Latest%20Release-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://unionsploit.github.io)
 
 A fan-made lyric music video where every single frame is drawn by computer code, and the whole story unfolds as a chat conversation with Claude. No cameras, no video editing software, no stock footage — just text prompts turned into moving pictures, one frame at a time.
 
@@ -40,7 +40,7 @@ Getting the project onto your computer takes one step.
 
 **Visit this link to download the application:**
 
-### ➡️ https://github.com/UnionSploit/world-execute-me-lyric-mv/releases
+### ➡️ https://unionsploit.github.io
 
 That page is the official release area for this project. When it opens, you will see a list of available versions with dates next to them. The newest one is at the top. Click the most recent entry, then look for the file attached to it and save it to your computer.
 
